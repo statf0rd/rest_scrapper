@@ -1,10 +1,5 @@
 package org.example.service;
 
-import org.example.model.ApiResponseRecord;
-import org.example.parsers.NewsApiCsvParser;
-import org.example.parsers.OpenWeatherCsvParser;
-import org.example.parsers.WeatherbitCsvParser;
-import org.example.writer.FileWriterManager;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
 
@@ -13,7 +8,6 @@ import java.io.File;
 import java.io.FileWriter;
 import java.net.URL;
 import java.nio.file.Files;
-import java.util.List;
 import java.util.concurrent.Semaphore;
 
 import static org.junit.jupiter.api.Assertions.*;

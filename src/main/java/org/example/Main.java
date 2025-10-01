@@ -14,13 +14,13 @@ import java.util.stream.Collectors;
 /**
  * Main: создаёт воркеры для каждого сервиса, но ограничивает число одновременно активных
  * API-запросов до n (через Semaphore), ждёт команду «stop» и завершает работу.
- *
+
  * Аргументы при запуске (в том же порядке):
  *   1) numThreads   – максимальное число одновременных потоков (n > 0)
  *   2) timeoutSec   – таймаут между запросами одного и того же сервиса (в секундах, t > 0)
  *   3) serviceList  – названия сервисов через запятую (например: newsapi,openweather,weatherbit)
  *   4) format       – "csv", "json" или "both"
- *
+
  * Пример:
  *   java -cp target/rest-scrapperr-1.0-SNAPSHOT.jar org.example.Main 2 10 newsapi,openweather both
  */
@@ -86,7 +86,7 @@ public class Main {
                 System.exit(1);
             }
 
-            // 5) Готовим маппу «имя сервиса → URL»
+
             Map<String, String> defaultUrlMap = new HashMap<>();
             defaultUrlMap.put("newsapi",
                     "https://newsapi.org/v2/top-headlines?country=us&apiKey=94642603b98c44d78f197a120e78159c");
